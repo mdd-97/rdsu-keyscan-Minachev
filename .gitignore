@@ -32,3 +32,5 @@
 **/notty.stdout
 
 /keyscan
+
+/build/
