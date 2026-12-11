@@ -17,7 +17,7 @@ Keyboard scanner with configurable function key recognition and a window margin.
 
 %build
 %autoreconf
-%configure %subst_enable keypad --with-margin=2
+%configure %{subst_enable keypad} --with-margin=2
 %make_build
 
 %check
